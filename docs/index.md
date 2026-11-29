@@ -2,15 +2,14 @@
 title: Tournois TenUp
 ---
 
-# Tournois de tennis à venir (36)
+# Tournois de tennis à venir (35)
 
-_Dernière mise à jour : 2026-11-28T21:01:22+01:00_  
+_Dernière mise à jour : 2026-11-29T01:04:01+01:00_  
 _Recherche : ville **Prévessin-Moëns, 01280**, rayon **50 km**._
 
 <table class="tournaments">
   <thead><tr><th>Date</th><th>Tournoi</th><th>Club</th><th>Ville</th><th>Distance</th></tr></thead>
   <tbody>
-    <tr><td>2026-11-28</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_211127" target="_blank" rel="noopener noreferrer">TMC Filles 11-14 (NC &gt; 30/1)</a></td><td>EVIAN TC</td><td>EVIAN LES BAINS</td><td>41,8 km</td></tr>
     <tr><td>2026-11-29</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_303143" target="_blank" rel="noopener noreferrer">Galaxie vert</a></td><td>DIVONNE LES BAINS (TC)</td><td>DIVONNE LES BAINS</td><td>10,1 km</td></tr>
     <tr><td>2026-12-05</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_211128" target="_blank" rel="noopener noreferrer">TMC Garçons 11-14 (30/3 &gt; 15/4)</a></td><td>EVIAN TC</td><td>EVIAN LES BAINS</td><td>41,8 km</td></tr>
     <tr><td>2026-12-06</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_304676" target="_blank" rel="noopener noreferrer">TMC 11-12 ans</a></td><td>SEYSSEL CORBONOD (TENNIS CLUB)</td><td>CORBONOD</td><td>38,9 km</td></tr>
