@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_scrape": "2026-12-02T13:02:44+01:00",
-    "tournament_count": 36,
+    "last_scrape": "2026-12-02T17:02:26+01:00",
+    "tournament_count": 43,
     "scrape_params": {
       "city": "Prévessin-Moëns, 01280",
       "distance_km": 50,
@@ -298,6 +298,54 @@
       "first_seen": "2026-11-16T01:04:00+01:00"
     },
     {
+      "id": "MOJA_322332",
+      "name": "tournoi jeunes",
+      "date_start": "2027-02-15",
+      "date_end": "2027-02-21",
+      "location": {
+        "club": "THYEZ T.C.",
+        "city": "THYEZ"
+      },
+      "distance": "41,1 km",
+      "first_seen": "2026-11-30T01:04:21+01:00"
+    },
+    {
+      "id": "MOJA_339981",
+      "name": "TMC 11/12 ans",
+      "date_start": "2027-02-16",
+      "date_end": "2027-02-16",
+      "location": {
+        "club": "ST PIERRE EN FAUCIGNY TC",
+        "city": "ST PIERRE EN FAUCIGNY"
+      },
+      "distance": "31,6 km",
+      "first_seen": "2026-12-02T17:02:26+01:00"
+    },
+    {
+      "id": "MOJA_329046",
+      "name": "TMC Orange des Rocailles",
+      "date_start": "2027-02-17",
+      "date_end": "2027-02-17",
+      "location": {
+        "club": "Tennis CLUB LES ROCAILLES ",
+        "city": "REIGNIER"
+      },
+      "distance": "21,9 km",
+      "first_seen": "2026-12-02T17:02:26+01:00"
+    },
+    {
+      "id": "MOJA_339952",
+      "name": "TMC mixte vert 9/10 ans",
+      "date_start": "2027-02-17",
+      "date_end": "2027-02-17",
+      "location": {
+        "club": "ST PIERRE EN FAUCIGNY TC",
+        "city": "ST PIERRE EN FAUCIGNY"
+      },
+      "distance": "31,6 km",
+      "first_seen": "2026-12-02T17:02:26+01:00"
+    },
+    {
       "id": "MOJA_210573",
       "name": "TMC vert 9/14 ans ",
       "date_start": "2027-02-18",
@@ -322,6 +370,18 @@
       "first_seen": "2026-11-19T01:04:19+01:00"
     },
     {
+      "id": "MOJA_329169",
+      "name": "TMC Vert des Rocailles",
+      "date_start": "2027-02-18",
+      "date_end": "2027-02-18",
+      "location": {
+        "club": "Tennis CLUB LES ROCAILLES ",
+        "city": "REIGNIER"
+      },
+      "distance": "21,9 km",
+      "first_seen": "2026-12-02T17:02:26+01:00"
+    },
+    {
       "id": "MOJA_208503",
       "name": "OPEN DES PETITS PRINCES ATP-M 2027",
       "date_start": "2027-02-20",
@@ -344,6 +404,30 @@
       },
       "distance": "10,1 km",
       "first_seen": "2026-11-21T01:03:58+01:00"
+    },
+    {
+      "id": "MOJA_328436",
+      "name": "Tmc Douvaine u10 Orange",
+      "date_start": "2027-02-20",
+      "date_end": "2027-02-20",
+      "location": {
+        "club": "DOUVAINE TC",
+        "city": "DOUVAINE"
+      },
+      "distance": "17,6 km",
+      "first_seen": "2026-12-02T17:02:26+01:00"
+    },
+    {
+      "id": "MOJA_328439",
+      "name": "Tmc Douvaine U10 vert",
+      "date_start": "2027-02-20",
+      "date_end": "2027-02-20",
+      "location": {
+        "club": "DOUVAINE TC",
+        "city": "DOUVAINE"
+      },
+      "distance": "17,6 km",
+      "first_seen": "2026-12-02T17:02:26+01:00"
     },
     {
       "id": "MOJA_331950",
@@ -430,16 +514,16 @@
       "first_seen": "2026-11-28T01:03:35+01:00"
     },
     {
-      "id": "MOJA_322332",
-      "name": "tournoi jeunes",
-      "date_start": "2027-03-01",
-      "date_end": "2027-03-06",
+      "id": "MOJA_328444",
+      "name": "Tmc Douvaine U 12 Vert",
+      "date_start": "2027-02-27",
+      "date_end": "2027-02-27",
       "location": {
-        "club": "THYEZ T.C.",
-        "city": "THYEZ"
+        "club": "DOUVAINE TC",
+        "city": "DOUVAINE"
       },
-      "distance": "41,1 km",
-      "first_seen": "2026-11-30T01:04:21+01:00"
+      "distance": "17,6 km",
+      "first_seen": "2026-12-02T17:02:26+01:00"
     }
   ]
 }
