@@ -4,7 +4,7 @@ title: Tournois TenUp
 
 # Tournois de tennis à venir (44)
 
-_Dernière mise à jour : 2026-12-04T17:01:51+01:00_  
+_Dernière mise à jour : 2026-12-04T21:01:27+01:00_  
 _Recherche : ville **Prévessin-Moëns, 01280**, rayon **50 km**._
 
 <table class="tournaments">
@@ -35,16 +35,16 @@ _Recherche : ville **Prévessin-Moëns, 01280**, rayon **50 km**._
     <tr><td>2027-02-15</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_210802" target="_blank" rel="noopener noreferrer">TMC Vert U12 Vallières</a></td><td>VALLIERES TENNIS CLUB</td><td>VALLIERES-SUR-FIER</td><td>42,8 km</td></tr>
     <tr><td>2027-02-15 → 2027-02-16</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_303982" target="_blank" rel="noopener noreferrer">Défi Orange TCAV</a></td><td>ANNECY LE VIEUX TC</td><td>ANNECY LE VIEUX</td><td>40,1 km</td></tr>
     <tr><td>2027-02-15 → 2027-02-21</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_322332" target="_blank" rel="noopener noreferrer">tournoi jeunes</a></td><td>THYEZ T.C.</td><td>THYEZ</td><td>41,1 km</td></tr>
-    <tr class="is-new"><td>2027-02-16</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_339981" target="_blank" rel="noopener noreferrer">TMC 11/12 ans</a> <span class="new-badge">NEW</span></td><td>ST PIERRE EN FAUCIGNY TC</td><td>ST PIERRE EN FAUCIGNY</td><td>31,6 km</td></tr>
-    <tr class="is-new"><td>2027-02-17</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_329046" target="_blank" rel="noopener noreferrer">TMC Orange des Rocailles</a> <span class="new-badge">NEW</span></td><td>Tennis CLUB LES ROCAILLES</td><td>REIGNIER</td><td>21,9 km</td></tr>
-    <tr class="is-new"><td>2027-02-17</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_339952" target="_blank" rel="noopener noreferrer">TMC mixte vert 9/10 ans</a> <span class="new-badge">NEW</span></td><td>ST PIERRE EN FAUCIGNY TC</td><td>ST PIERRE EN FAUCIGNY</td><td>31,6 km</td></tr>
+    <tr><td>2027-02-16</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_339981" target="_blank" rel="noopener noreferrer">TMC 11/12 ans</a></td><td>ST PIERRE EN FAUCIGNY TC</td><td>ST PIERRE EN FAUCIGNY</td><td>31,6 km</td></tr>
+    <tr><td>2027-02-17</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_329046" target="_blank" rel="noopener noreferrer">TMC Orange des Rocailles</a></td><td>Tennis CLUB LES ROCAILLES</td><td>REIGNIER</td><td>21,9 km</td></tr>
+    <tr><td>2027-02-17</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_339952" target="_blank" rel="noopener noreferrer">TMC mixte vert 9/10 ans</a></td><td>ST PIERRE EN FAUCIGNY TC</td><td>ST PIERRE EN FAUCIGNY</td><td>31,6 km</td></tr>
     <tr><td>2027-02-18 → 2027-02-19</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_210573" target="_blank" rel="noopener noreferrer">TMC vert 9/14 ans</a></td><td>SAINT JORIOZ TC</td><td>ST JORIOZ</td><td>48,0 km</td></tr>
     <tr><td>2027-02-18 → 2027-02-19</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_303985" target="_blank" rel="noopener noreferrer">Défi Vert TCAV</a></td><td>ANNECY LE VIEUX TC</td><td>ANNECY LE VIEUX</td><td>40,1 km</td></tr>
-    <tr class="is-new"><td>2027-02-18</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_329169" target="_blank" rel="noopener noreferrer">TMC Vert des Rocailles</a> <span class="new-badge">NEW</span></td><td>Tennis CLUB LES ROCAILLES</td><td>REIGNIER</td><td>21,9 km</td></tr>
+    <tr><td>2027-02-18</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_329169" target="_blank" rel="noopener noreferrer">TMC Vert des Rocailles</a></td><td>Tennis CLUB LES ROCAILLES</td><td>REIGNIER</td><td>21,9 km</td></tr>
     <tr><td>2027-02-20 → 2027-03-06</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_208503" target="_blank" rel="noopener noreferrer">OPEN DES PETITS PRINCES ATP-M 2027</a></td><td>PREVESSIN-MOENS (ASSOCIATION TENNIS DE)</td><td>PREVESSIN MOENS</td><td>0,6 km</td></tr>
     <tr><td>2027-02-20</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_315616" target="_blank" rel="noopener noreferrer">Tmc 11 12  ans Nc à 30/4</a></td><td>DIVONNE LES BAINS (TC)</td><td>DIVONNE LES BAINS</td><td>10,1 km</td></tr>
-    <tr class="is-new"><td>2027-02-20</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_328436" target="_blank" rel="noopener noreferrer">Tmc Douvaine u10 Orange</a> <span class="new-badge">NEW</span></td><td>DOUVAINE TC</td><td>DOUVAINE</td><td>17,6 km</td></tr>
-    <tr class="is-new"><td>2027-02-20</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_328439" target="_blank" rel="noopener noreferrer">Tmc Douvaine U10 vert</a> <span class="new-badge">NEW</span></td><td>DOUVAINE TC</td><td>DOUVAINE</td><td>17,6 km</td></tr>
+    <tr><td>2027-02-20</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_328436" target="_blank" rel="noopener noreferrer">Tmc Douvaine u10 Orange</a></td><td>DOUVAINE TC</td><td>DOUVAINE</td><td>17,6 km</td></tr>
+    <tr><td>2027-02-20</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_328439" target="_blank" rel="noopener noreferrer">Tmc Douvaine U10 vert</a></td><td>DOUVAINE TC</td><td>DOUVAINE</td><td>17,6 km</td></tr>
     <tr><td>2027-02-20 → 2027-02-26</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_331950" target="_blank" rel="noopener noreferrer">ARA 74 - Championnat individuel jeunes 2027</a></td><td>COMITE HAUTE SAVOIE TENNIS</td><td>LA ROCHE SUR FORON</td><td>26,6 km</td></tr>
     <tr><td>2027-02-21</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_315626" target="_blank" rel="noopener noreferrer">Tmc 11/12 ans 30/3  a 30/1</a></td><td>DIVONNE LES BAINS (TC)</td><td>DIVONNE LES BAINS</td><td>10,1 km</td></tr>
     <tr><td>2027-02-22 → 2027-02-23</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_210575" target="_blank" rel="noopener noreferrer">TMC 11/14 ans NC-30/2</a></td><td>SAINT JORIOZ TC</td><td>ST JORIOZ</td><td>48,0 km</td></tr>
@@ -52,7 +52,7 @@ _Recherche : ville **Prévessin-Moëns, 01280**, rayon **50 km**._
     <tr><td>2027-02-24 → 2027-02-25</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_210578" target="_blank" rel="noopener noreferrer">TMC 11/14 ans 30/3-15/14</a></td><td>SAINT JORIOZ TC</td><td>ST JORIOZ</td><td>48,0 km</td></tr>
     <tr><td>2027-02-25 → 2027-02-26</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_209509" target="_blank" rel="noopener noreferrer">TMC vert U10 Sevrier vacances d'hiver</a></td><td>SEVRIER TC</td><td>SEVRIER</td><td>46,8 km</td></tr>
     <tr><td>2027-02-27</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_301443" target="_blank" rel="noopener noreferrer">Circuit Galaxie Tennis U10 Vert Ferney Voltaire</a></td><td>FERNEY VOLTAIRE (TC DE)</td><td>FERNEY VOLTAIRE</td><td>2,3 km</td></tr>
-    <tr class="is-new"><td>2027-02-27</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_328444" target="_blank" rel="noopener noreferrer">Tmc Douvaine U 12 Vert</a> <span class="new-badge">NEW</span></td><td>DOUVAINE TC</td><td>DOUVAINE</td><td>17,6 km</td></tr>
+    <tr><td>2027-02-27</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_328444" target="_blank" rel="noopener noreferrer">Tmc Douvaine U 12 Vert</a></td><td>DOUVAINE TC</td><td>DOUVAINE</td><td>17,6 km</td></tr>
     <tr class="is-new"><td>2027-03-05 → 2027-03-07</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_343969" target="_blank" rel="noopener noreferrer">TMC du Dahu vert U9</a> <span class="new-badge">NEW</span></td><td>COMITE HAUTE SAVOIE TENNIS</td><td>LA ROCHE SUR FORON</td><td>26,6 km</td></tr>
   </tbody>
 </table>
