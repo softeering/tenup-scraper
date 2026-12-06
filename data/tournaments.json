@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_scrape": "2026-12-05T21:01:29+01:00",
-    "tournament_count": 45,
+    "last_scrape": "2026-12-06T01:03:44+01:00",
+    "tournament_count": 46,
     "scrape_params": {
       "city": "Prévessin-Moëns, 01280",
       "distance_km": 50,
@@ -9,18 +9,6 @@
     }
   },
   "tournaments": [
-    {
-      "id": "MOJA_211128",
-      "name": "TMC Garçons 11-14 (30/3 > 15/4)",
-      "date_start": "2026-12-05",
-      "date_end": "2026-12-05",
-      "location": {
-        "club": "EVIAN TC",
-        "city": "EVIAN LES BAINS"
-      },
-      "distance": "41,8 km",
-      "first_seen": "2026-09-27T20:16:55+02:00"
-    },
     {
       "id": "MOJA_304676",
       "name": "TMC 11-12 ans",
@@ -548,6 +536,30 @@
       },
       "distance": "27,3 km",
       "first_seen": "2026-12-05T01:03:45+01:00"
+    },
+    {
+      "id": "MOJA_304683",
+      "name": "TMC ORANGE",
+      "date_start": "2027-03-07",
+      "date_end": "2027-03-07",
+      "location": {
+        "club": "SEYSSEL CORBONOD (TENNIS CLUB)",
+        "city": "CORBONOD"
+      },
+      "distance": "38,9 km",
+      "first_seen": "2026-12-06T01:03:44+01:00"
+    },
+    {
+      "id": "MOJA_337652",
+      "name": "TMC Mixte Orange 7 mars 2027",
+      "date_start": "2027-03-07",
+      "date_end": "2027-03-07",
+      "location": {
+        "club": "MONTREAL LA CLUSE (AS)",
+        "city": "MONTREAL LA CLUSE"
+      },
+      "distance": "40,5 km",
+      "first_seen": "2026-12-06T01:03:44+01:00"
     }
   ]
 }
