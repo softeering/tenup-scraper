@@ -4,7 +4,7 @@ title: Tournois TenUp
 
 # Tournois de tennis à venir (46)
 
-_Dernière mise à jour : 2026-12-06T01:03:44+01:00_  
+_Dernière mise à jour : 2026-12-06T05:01:36+01:00_  
 _Recherche : ville **Prévessin-Moëns, 01280**, rayon **50 km**._
 
 <table class="tournaments">
@@ -52,7 +52,7 @@ _Recherche : ville **Prévessin-Moëns, 01280**, rayon **50 km**._
     <tr><td>2027-02-25 → 2027-02-26</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_209509" target="_blank" rel="noopener noreferrer">TMC vert U10 Sevrier vacances d'hiver</a></td><td>SEVRIER TC</td><td>SEVRIER</td><td>46,8 km</td></tr>
     <tr><td>2027-02-27</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_301443" target="_blank" rel="noopener noreferrer">Circuit Galaxie Tennis U10 Vert Ferney Voltaire</a></td><td>FERNEY VOLTAIRE (TC DE)</td><td>FERNEY VOLTAIRE</td><td>2,3 km</td></tr>
     <tr><td>2027-02-27</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_328444" target="_blank" rel="noopener noreferrer">Tmc Douvaine U 12 Vert</a></td><td>DOUVAINE TC</td><td>DOUVAINE</td><td>17,6 km</td></tr>
-    <tr class="is-new"><td>2027-03-05 → 2027-03-07</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_343969" target="_blank" rel="noopener noreferrer">TMC du Dahu vert U9</a> <span class="new-badge">NEW</span></td><td>COMITE HAUTE SAVOIE TENNIS</td><td>LA ROCHE SUR FORON</td><td>26,6 km</td></tr>
+    <tr><td>2027-03-05 → 2027-03-07</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_343969" target="_blank" rel="noopener noreferrer">TMC du Dahu vert U9</a></td><td>COMITE HAUTE SAVOIE TENNIS</td><td>LA ROCHE SUR FORON</td><td>26,6 km</td></tr>
     <tr class="is-new"><td>2027-03-06 → 2027-03-07</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_308173" target="_blank" rel="noopener noreferrer">tournoi vert</a> <span class="new-badge">NEW</span></td><td>VALSERHONE TENNIS PADEL</td><td>BELLEGARDE SUR VALSERINE</td><td>27,3 km</td></tr>
     <tr class="is-new"><td>2027-03-07</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_304683" target="_blank" rel="noopener noreferrer">TMC ORANGE</a> <span class="new-badge">NEW</span></td><td>SEYSSEL CORBONOD (TENNIS CLUB)</td><td>CORBONOD</td><td>38,9 km</td></tr>
     <tr class="is-new"><td>2027-03-07</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_337652" target="_blank" rel="noopener noreferrer">TMC Mixte Orange 7 mars 2027</a> <span class="new-badge">NEW</span></td><td>MONTREAL LA CLUSE (AS)</td><td>MONTREAL LA CLUSE</td><td>40,5 km</td></tr>
