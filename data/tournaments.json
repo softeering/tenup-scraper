@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_scrape": "2026-12-11T13:02:10+01:00",
-    "tournament_count": 45,
+    "last_scrape": "2026-12-11T17:02:12+01:00",
+    "tournament_count": 47,
     "scrape_params": {
       "city": "Prévessin-Moëns, 01280",
       "distance_km": 50,
@@ -142,6 +142,18 @@
       "first_seen": "2026-10-04T02:50:49+02:00"
     },
     {
+      "id": "MOJA_347135",
+      "name": "TMC ORANGE MASTEUR",
+      "date_start": "2027-01-10",
+      "date_end": "2027-01-10",
+      "location": {
+        "club": "TENNIS PADEL DE CLAIRVAUX-LES-LACS",
+        "city": "CLAIRVAUX LES LACS"
+      },
+      "distance": "43,1 km",
+      "first_seen": "2026-12-11T17:02:12+01:00"
+    },
+    {
       "id": "MOJA_306781",
       "name": "tournoi orange",
       "date_start": "2027-01-16",
@@ -152,6 +164,18 @@
       },
       "distance": "27,3 km",
       "first_seen": "2026-10-17T02:05:41+02:00"
+    },
+    {
+      "id": "MOJA_347136",
+      "name": "TMC MASTERS VERT",
+      "date_start": "2027-01-17",
+      "date_end": "2027-01-17",
+      "location": {
+        "club": "TENNIS PADEL DE CLAIRVAUX-LES-LACS",
+        "city": "CLAIRVAUX LES LACS"
+      },
+      "distance": "43,1 km",
+      "first_seen": "2026-12-11T17:02:12+01:00"
     },
     {
       "id": "MOJA_211227",

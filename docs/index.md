@@ -2,9 +2,9 @@
 title: Tournois TenUp
 ---
 
-# Tournois de tennis à venir (45)
+# Tournois de tennis à venir (47)
 
-_Dernière mise à jour : 2026-12-11T13:02:10+01:00_  
+_Dernière mise à jour : 2026-12-11T17:02:12+01:00_  
 _Recherche : ville **Prévessin-Moëns, 01280**, rayon **50 km**._
 
 <table class="tournaments">
@@ -21,7 +21,9 @@ _Recherche : ville **Prévessin-Moëns, 01280**, rayon **50 km**._
     <tr><td>2026-12-22</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_306696" target="_blank" rel="noopener noreferrer">Tmc Douvaine vert U10</a></td><td>DOUVAINE TC</td><td>DOUVAINE</td><td>17,6 km</td></tr>
     <tr><td>2027-01-02</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_211184" target="_blank" rel="noopener noreferrer">Sport 2000 Chablais Tour Orange</a></td><td>THONON LES BAINS TC</td><td>THONON LES BAINS</td><td>31,3 km</td></tr>
     <tr><td>2027-01-03</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_211186" target="_blank" rel="noopener noreferrer">Sport 2000 Chablais Tour Vert U10</a></td><td>THONON LES BAINS TC</td><td>THONON LES BAINS</td><td>31,3 km</td></tr>
+    <tr class="is-new"><td>2027-01-10</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_347135" target="_blank" rel="noopener noreferrer">TMC ORANGE MASTEUR</a> <span class="new-badge">NEW</span></td><td>TENNIS PADEL DE CLAIRVAUX-LES-LACS</td><td>CLAIRVAUX LES LACS</td><td>43,1 km</td></tr>
     <tr><td>2027-01-16</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_306781" target="_blank" rel="noopener noreferrer">tournoi orange</a></td><td>VALSERHONE TENNIS PADEL</td><td>BELLEGARDE SUR VALSERINE</td><td>27,3 km</td></tr>
+    <tr class="is-new"><td>2027-01-17</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_347136" target="_blank" rel="noopener noreferrer">TMC MASTERS VERT</a> <span class="new-badge">NEW</span></td><td>TENNIS PADEL DE CLAIRVAUX-LES-LACS</td><td>CLAIRVAUX LES LACS</td><td>43,1 km</td></tr>
     <tr><td>2027-01-30</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_211227" target="_blank" rel="noopener noreferrer">TMC vert Gex</a></td><td>GEX (TENNIS CLUB DE)</td><td>GEX</td><td>8,1 km</td></tr>
     <tr><td>2027-01-30</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_211228" target="_blank" rel="noopener noreferrer">TMC G Vert Gex</a></td><td>GEX (TENNIS CLUB DE)</td><td>GEX</td><td>8,1 km</td></tr>
     <tr><td>2027-02-07</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_304677" target="_blank" rel="noopener noreferrer">TMC BALLE VERTE</a></td><td>SEYSSEL CORBONOD (TENNIS CLUB)</td><td>CORBONOD</td><td>38,9 km</td></tr>
