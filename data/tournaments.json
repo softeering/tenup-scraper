@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_scrape": "2026-12-11T21:01:44+01:00",
-    "tournament_count": 47,
+    "last_scrape": "2026-12-12T01:04:36+01:00",
+    "tournament_count": 48,
     "scrape_params": {
       "city": "Prévessin-Moëns, 01280",
       "distance_km": 50,
@@ -572,6 +572,18 @@
       },
       "distance": "40,5 km",
       "first_seen": "2026-12-06T01:03:44+01:00"
+    },
+    {
+      "id": "MOJA_346417",
+      "name": "Tournoi Orange  8 joueurs",
+      "date_start": "2027-03-13",
+      "date_end": "2027-03-13",
+      "location": {
+        "club": "TENNIS SAN CLAUDIEN",
+        "city": "ST CLAUDE"
+      },
+      "distance": "20,5 km",
+      "first_seen": "2026-12-12T01:04:36+01:00"
     }
   ]
 }
