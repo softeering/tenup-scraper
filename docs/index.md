@@ -2,15 +2,14 @@
 title: Tournois TenUp
 ---
 
-# Tournois de tennis à venir (48)
+# Tournois de tennis à venir (47)
 
-_Dernière mise à jour : 2026-12-12T21:01:42+01:00_  
+_Dernière mise à jour : 2026-12-13T01:04:39+01:00_  
 _Recherche : ville **Prévessin-Moëns, 01280**, rayon **50 km**._
 
 <table class="tournaments">
   <thead><tr><th>Date</th><th>Tournoi</th><th>Club</th><th>Ville</th><th>Distance</th></tr></thead>
   <tbody>
-    <tr><td>2026-12-12</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_336397" target="_blank" rel="noopener noreferrer">Tournoi orange TC Nantua</a></td><td>NANTUA (TENNIS CLUB DE)</td><td>NANTUA</td><td>38,7 km</td></tr>
     <tr><td>2026-12-13</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_325517" target="_blank" rel="noopener noreferrer">TMC Vert 11/12 ans Cranves-Sales</a></td><td>CRANVES SALES TC</td><td>CRANVES SALES</td><td>17,8 km</td></tr>
     <tr><td>2026-12-21</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_208507" target="_blank" rel="noopener noreferrer">TMC ORANGE 7-10 ANS ATP-M</a></td><td>PREVESSIN-MOENS (ASSOCIATION TENNIS DE)</td><td>PREVESSIN MOENS</td><td>0,6 km</td></tr>
     <tr><td>2026-12-21</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_210322" target="_blank" rel="noopener noreferrer">TMC VERT 8 JOUEURS</a></td><td>ALLINGES TC</td><td>ALLINGES</td><td>31,8 km</td></tr>
