@@ -4,7 +4,7 @@ title: Tournois TenUp
 
 # Tournois de tennis à venir (50)
 
-_Dernière mise à jour : 2026-12-21T05:01:42+01:00_  
+_Dernière mise à jour : 2026-12-21T09:01:54+01:00_  
 _Recherche : ville **Prévessin-Moëns, 01280**, rayon **50 km**._
 
 <table class="tournaments">
