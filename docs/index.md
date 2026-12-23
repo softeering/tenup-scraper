@@ -2,9 +2,9 @@
 title: Tournois TenUp
 ---
 
-# Tournois de tennis à venir (43)
+# Tournois de tennis à venir (44)
 
-_Dernière mise à jour : 2026-12-23T13:01:49+01:00_  
+_Dernière mise à jour : 2026-12-23T17:01:57+01:00_  
 _Recherche : ville **Prévessin-Moëns, 01280**, rayon **50 km**._
 
 <table class="tournaments">
@@ -45,6 +45,7 @@ _Recherche : ville **Prévessin-Moëns, 01280**, rayon **50 km**._
     <tr><td>2027-02-25 → 2027-02-26</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_209509" target="_blank" rel="noopener noreferrer">TMC vert U10 Sevrier vacances d'hiver</a></td><td>SEVRIER TC</td><td>SEVRIER</td><td>46,8 km</td></tr>
     <tr><td>2027-02-27</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_301443" target="_blank" rel="noopener noreferrer">Circuit Galaxie Tennis U10 Vert Ferney Voltaire</a></td><td>FERNEY VOLTAIRE (TC DE)</td><td>FERNEY VOLTAIRE</td><td>2,3 km</td></tr>
     <tr><td>2027-02-27</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_328444" target="_blank" rel="noopener noreferrer">Tmc Douvaine U 12 Vert</a></td><td>DOUVAINE TC</td><td>DOUVAINE</td><td>17,6 km</td></tr>
+    <tr class="is-new"><td>2027-02-28</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_351500" target="_blank" rel="noopener noreferrer">Circuit U10 Galaxie Tennis Niveau vert du TCFV</a> <span class="new-badge">NEW</span></td><td>FERNEY VOLTAIRE (TC DE)</td><td>FERNEY VOLTAIRE</td><td>2,3 km</td></tr>
     <tr><td>2027-03-05 → 2027-03-07</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_343969" target="_blank" rel="noopener noreferrer">TMC du Dahu vert U9</a></td><td>COMITE HAUTE SAVOIE TENNIS</td><td>LA ROCHE SUR FORON</td><td>26,6 km</td></tr>
     <tr><td>2027-03-06 → 2027-03-07</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_308173" target="_blank" rel="noopener noreferrer">tournoi vert</a></td><td>VALSERHONE TENNIS PADEL</td><td>BELLEGARDE SUR VALSERINE</td><td>27,3 km</td></tr>
     <tr><td>2027-03-06</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_342373" target="_blank" rel="noopener noreferrer">TMC Jeunes 11-14 (NC &gt; 30/1)</a></td><td>EVIAN TC</td><td>EVIAN LES BAINS</td><td>41,8 km</td></tr>
