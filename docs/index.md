@@ -2,17 +2,14 @@
 title: Tournois TenUp
 ---
 
-# Tournois de tennis à venir (46)
+# Tournois de tennis à venir (43)
 
-_Dernière mise à jour : 2026-12-22T21:01:31+01:00_  
+_Dernière mise à jour : 2026-12-23T01:03:48+01:00_  
 _Recherche : ville **Prévessin-Moëns, 01280**, rayon **50 km**._
 
 <table class="tournaments">
   <thead><tr><th>Date</th><th>Tournoi</th><th>Club</th><th>Ville</th><th>Distance</th></tr></thead>
   <tbody>
-    <tr><td>2026-12-22</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_208508" target="_blank" rel="noopener noreferrer">TMC VERT MIXTE 8-12 ANS ATP-M</a></td><td>PREVESSIN-MOENS (ASSOCIATION TENNIS DE)</td><td>PREVESSIN MOENS</td><td>0,6 km</td></tr>
-    <tr><td>2026-12-22 → 2027-01-02</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_211231" target="_blank" rel="noopener noreferrer">Tournoi jeunes indoor</a></td><td>PRINGY TC</td><td>ANNECY</td><td>35,8 km</td></tr>
-    <tr><td>2026-12-22</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_306696" target="_blank" rel="noopener noreferrer">Tmc Douvaine vert U10</a></td><td>DOUVAINE TC</td><td>DOUVAINE</td><td>17,6 km</td></tr>
     <tr><td>2027-01-02</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_211184" target="_blank" rel="noopener noreferrer">Sport 2000 Chablais Tour Orange</a></td><td>THONON LES BAINS TC</td><td>THONON LES BAINS</td><td>31,3 km</td></tr>
     <tr><td>2027-01-03</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_211186" target="_blank" rel="noopener noreferrer">Sport 2000 Chablais Tour Vert U10</a></td><td>THONON LES BAINS TC</td><td>THONON LES BAINS</td><td>31,3 km</td></tr>
     <tr><td>2027-01-10</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_347135" target="_blank" rel="noopener noreferrer">TMC ORANGE MASTEUR</a></td><td>TENNIS PADEL DE CLAIRVAUX-LES-LACS</td><td>CLAIRVAUX LES LACS</td><td>43,1 km</td></tr>
