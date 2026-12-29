@@ -4,7 +4,7 @@ title: Tournois TenUp
 
 # Tournois de tennis à venir (46)
 
-_Dernière mise à jour : 2026-12-29T01:03:23+01:00_  
+_Dernière mise à jour : 2026-12-29T05:06:53+01:00_  
 _Recherche : ville **Prévessin-Moëns, 01280**, rayon **50 km**._
 
 <table class="tournaments">
@@ -55,6 +55,6 @@ _Recherche : ville **Prévessin-Moëns, 01280**, rayon **50 km**._
     <tr><td>2027-03-20</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_341951" target="_blank" rel="noopener noreferrer">TMC Orange</a></td><td>GEX (TENNIS CLUB DE)</td><td>GEX</td><td>8,1 km</td></tr>
     <tr><td>2027-03-20</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_346414" target="_blank" rel="noopener noreferrer">Tournoi vert  8 joueurs</a></td><td>TENNIS SAN CLAUDIEN</td><td>ST CLAUDE</td><td>20,5 km</td></tr>
     <tr><td>2027-03-27 → 2027-04-11</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_337389" target="_blank" rel="noopener noreferrer">OPEN JEUNES GEORGES THIOLLIERE 2027</a></td><td>VALSERHONE TENNIS PADEL</td><td>BELLEGARDE SUR VALSERINE</td><td>27,3 km</td></tr>
-    <tr class="is-new"><td>2027-03-28</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_347137" target="_blank" rel="noopener noreferrer">TMC MASTERS ORANGE</a> <span class="new-badge">NEW</span></td><td>TENNIS PADEL DE CLAIRVAUX-LES-LACS</td><td>CLAIRVAUX LES LACS</td><td>43,1 km</td></tr>
+    <tr><td>2027-03-28</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_347137" target="_blank" rel="noopener noreferrer">TMC MASTERS ORANGE</a></td><td>TENNIS PADEL DE CLAIRVAUX-LES-LACS</td><td>CLAIRVAUX LES LACS</td><td>43,1 km</td></tr>
   </tbody>
 </table>
